@@ -1,0 +1,7 @@
+Lab20: llm_client — lấy token usage thật từ OpenAI API
+
+Thay vì ước tính token bằng _approx_tokens cho cả 2 backend,
+_openai_complete giờ trả LLMResponse trực tiếp với usage.prompt_tokens
+và usage.completion_tokens từ API response — cost_usd chính xác hơn.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>

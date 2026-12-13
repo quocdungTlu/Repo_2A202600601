@@ -1,0 +1,14 @@
+Lab18: implement M1-M5 Production RAG Pipeline + evaluation
+
+- M1: semantic / hierarchical / structure-aware chunking
+- M2: BM25 + BAAI/bge-m3 dense + RRF hybrid search (Qdrant)
+- M3: CrossEncoder BAAI/bge-reranker-v2-m3 reranker
+- M4: RAGAS evaluation (4 metrics) with Antco gateway fallback
+- M5: combined enrichment (summary + HyQA + contextual + metadata, 1 call/chunk)
+- pipeline.py: end-to-end M1→M2→M3→M4→M5, saves reports/ragas_report.json
+- analysis/failure_analysis.md: diagnostic tree + Bottom-5 failure breakdown
+- analysis/reflections/reflection_LuongQuocDung.md: Part1-3 individual reflection
+- All 37 tests pass (M1:13, M2:5, M3:5, M4:4, M5:10)
+- RAGAS scores NaN: budget exhausted ($30.09 > $30); pipeline ran fully
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>

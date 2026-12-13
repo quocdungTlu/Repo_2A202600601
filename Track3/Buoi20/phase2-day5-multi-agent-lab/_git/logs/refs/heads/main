@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 719695d7b1000ddd9889c3d5b673908730ca7570 QuocdungNe <quocdungne2011@gmail.com> 1782272807 +0700	clone: from https://github.com/VinUni-AI20k/phase2-day5-multi-agent-lab.git
+719695d7b1000ddd9889c3d5b673908730ca7570 bcd6018057a7f0aa25c49d7191468c5e2c0686fc QuocdungNe <quocdungne2011@gmail.com> 1782274868 +0700	commit: Lab20: implement multi-agent research system — M1-M4 + bonus critic
+bcd6018057a7f0aa25c49d7191468c5e2c0686fc d76a60921007ebb742ba13f6defa051fcfb0384c QuocdungNe <quocdungne2011@gmail.com> 1782275761 +0700	commit: Lab20: llm_client — lấy token usage thật từ OpenAI API
